@@ -1,0 +1,16 @@
+# Numbered C examples compile to executables without an extension
+/learn-c/[0-9][0-9]_*
+!/learn-c/[0-9][0-9]_*.*
+!/learn-c/[0-9][0-9]_*/
+
+# Build outputs
+build/
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+*.so.*
+*.dll
+*.dylib
